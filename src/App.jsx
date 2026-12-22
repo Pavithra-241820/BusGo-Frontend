@@ -1,12 +1,11 @@
-
+```jsx
 import { Routes, Route } from "react-router-dom";
 
-import Navbar from "./components/Navbar";
-
-import Home from "./pages/Home";
-import Login from "./pages/Login";
-import Register from "./pages/Register";
-import SearchBuses from "./pages/SearchBuses";
+import Navbar from "./components/navbar";
+import Home from "./pages/home";
+import Login from "./pages/login";
+import Register from "./pages/register";
+import SearchBuses from "./pages/searchbuses";
 
 function App() {
   return (
@@ -35,4 +34,4 @@ function App() {
 }
 
 export default App;
-
+```
