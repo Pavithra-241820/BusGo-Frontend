@@ -1,6 +1,6 @@
 
 import { Link } from "react-router-dom";
-import "./Navbar.css";
+import "./navbar.css";
 
 function Navbar() {
   return (
@@ -16,8 +16,12 @@ function Navbar() {
       </div>
 
       <div className="nav-buttons">
-        <Link to="/login" className="login-btn">Login</Link>
-        <Link to="/register" className="register-btn">Sign Up</Link>
+        <Link to="/login" className="login-btn">
+          Login
+        </Link>
+        <Link to="/register" className="register-btn">
+          Sign Up
+        </Link>
       </div>
     </nav>
   );

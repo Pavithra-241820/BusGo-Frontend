@@ -1,5 +1,5 @@
 
-import "./SearchBuses.css";
+import "./searchbuses.css";
 
 function SearchBuses() {
   return (
@@ -13,12 +13,20 @@ function SearchBuses() {
         <form className="bus-search-form">
           <div className="search-field">
             <label>From</label>
-            <input type="text" placeholder="Enter departure city" required />
+            <input
+              type="text"
+              placeholder="Enter departure city"
+              required
+            />
           </div>
 
           <div className="search-field">
             <label>To</label>
-            <input type="text" placeholder="Enter destination city" required />
+            <input
+              type="text"
+              placeholder="Enter destination city"
+              required
+            />
           </div>
 
           <div className="search-field">
